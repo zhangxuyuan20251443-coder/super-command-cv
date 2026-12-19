@@ -1,0 +1,12 @@
+.DS_Store
+/build/
+/outputs/
+/.swiftpm/
+*.app/
+*.dSYM/
+*.xcuserstate
+*.zip
+*.dmg
+status.json
+.env
+.env.*
